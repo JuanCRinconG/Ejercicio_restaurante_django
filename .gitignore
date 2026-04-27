@@ -1,1 +1,8 @@
 RestauranteEnv/
+env/
+__Pycache__/
+*.pyc
+db.sqlite3
+.env
+*.log
+.DS_store

@@ -75,11 +75,21 @@ WSGI_APPLICATION = 'config.wsgi.application'
 
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'db.sqlite3',
+        'ENGINE': 'mssql',
+        'NAME': 'Restaurante_501',
+        'USER': 'sa',
+        'PASSWORD': '1234',
+        'HOST': r'192.168.56.1',
+        'PORT': '1433',
+        'OPTIONS': {
+            'driver': 'ODBC Driver 17 for SQL Server',
+            'extra_params': 'TrustServerCeritificate=no'
+        },
     }
 }
 
+DATABASE_CONNECTION_POOLING = False
+CONN_MAX_AGE = 0
 
 # Password validation
 # https://docs.djangoproject.com/en/6.0/ref/settings/#auth-password-validators
